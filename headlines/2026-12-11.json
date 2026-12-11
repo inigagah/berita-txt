@@ -1,4 +1,505 @@
 {
   "Kompas": [],
-  "Detik": []
+  "Detik": [
+    {
+      "title": "Ketua DPD: Sugiono Negarawan Relakan Kesempatan Wapres ke Amran",
+      "link": "https://news.detik.com/berita/d-8794447/ketua-dpd-sugiono-negarawan-relakan-kesempatan-wapres-ke-amran",
+      "time": "22:15 WIB"
+    },
+    {
+      "title": "Tukang Susu Kambing Lecehkan Anak Kecil di Masjid Bogor, Sempat Dimassa",
+      "link": "https://news.detik.com/berita/d-8794445/tukang-susu-kambing-lecehkan-anak-kecil-di-masjid-bogor-sempat-dimassa",
+      "time": "22:11 WIB"
+    },
+    {
+      "title": "Hadiri KTT G20, Prabowo Terbang ke Miami AS Malam Ini",
+      "link": "https://news.detik.com/berita/d-8794442/hadiri-ktt-g20-prabowo-terbang-ke-miami-as-malam-ini",
+      "time": "22:06 WIB"
+    },
+    {
+      "title": "Dukung Sugiono, NasDem Jelaskan Alasan Terima Amran Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8794435/dukung-sugiono-nasdem-jelaskan-alasan-terima-amran-jadi-wapres",
+      "time": "21:55 WIB"
+    },
+    {
+      "title": "Walkot Makassar Ucapkan Selamat Amran Jadi Wapres: Kebanggaan Sulsel",
+      "link": "https://news.detik.com/berita/d-8794424/walkot-makassar-ucapkan-selamat-amran-jadi-wapres-kebanggaan-sulsel",
+      "time": "21:49 WIB"
+    },
+    {
+      "title": "Terima Kasih Prabowo ke Sugiono Usai Maju Sebagai Cawapres",
+      "link": "https://news.detik.com/berita/d-8794423/terima-kasih-prabowo-ke-sugiono-usai-maju-sebagai-cawapres",
+      "time": "21:47 WIB"
+    },
+    {
+      "title": "Amran Jadi Wapres, MPR Minta Persoalan Papua Jadi Perhatian Serius",
+      "link": "https://news.detik.com/berita/d-8794393/amran-jadi-wapres-mpr-minta-persoalan-papua-jadi-perhatian-serius",
+      "time": "21:30 WIB"
+    },
+    {
+      "title": "Demokrat Sebut Sugiono Tak Mundur, tapi Beri Dukungan ke Amran sebagai Wapres",
+      "link": "https://news.detik.com/berita/d-8794414/demokrat-sebut-sugiono-tak-mundur-tapi-beri-dukungan-ke-amran-sebagai-wapres",
+      "time": "21:30 WIB"
+    },
+    {
+      "title": "DKI Gelar Christmas Carol di 4 Lokasi, Puncaknya 22 Desember",
+      "link": "https://news.detik.com/berita/d-8794412/dki-gelar-christmas-carol-di-4-lokasi-puncaknya-22-desember",
+      "time": "21:27 WIB"
+    },
+    {
+      "title": "4 Fakta Kakek di Bekasi Tikam Tetangga gara-gara Berisik",
+      "link": "https://news.detik.com/berita/d-8794390/4-fakta-kakek-di-bekasi-tikam-tetangga-gara-gara-berisik",
+      "time": "21:10 WIB"
+    },
+    {
+      "title": "Rumah di Cipete Utara Jaksel Kebakaran, 80 Personel Damkar ke TKP",
+      "link": "https://news.detik.com/berita/d-8794389/rumah-di-cipete-utara-jaksel-kebakaran-80-personel-damkar-ke-tkp",
+      "time": "21:09 WIB"
+    },
+    {
+      "title": "Komisi VI DPR Harap Wapres Amran Bisa Perkuat Koordinasi Lintas Kementerian",
+      "link": "https://news.detik.com/berita/d-8794387/komisi-vi-dpr-harap-wapres-amran-bisa-perkuat-koordinasi-lintas-kementerian",
+      "time": "21:09 WIB"
+    },
+    {
+      "title": "Kado HUT Ke-69, Pertamina Raih Penghargaan Badan Publik Informatif",
+      "link": "https://news.detik.com/berita/d-8794369/kado-hut-ke-69-pertamina-raih-penghargaan-badan-publik-informatif",
+      "time": "20:59 WIB"
+    },
+    {
+      "title": "Pramono Siapkan 2.750 Personel Bantu Kemenhub Amankan Nataru",
+      "link": "https://news.detik.com/berita/d-8794368/pramono-siapkan-2-750-personel-bantu-kemenhub-amankan-nataru",
+      "time": "20:58 WIB"
+    },
+    {
+      "title": "Waka MPR Minta Wapres Terpilih Mampu Bantu Jawab Persoalan Struktural",
+      "link": "https://news.detik.com/berita/d-8794363/waka-mpr-minta-wapres-terpilih-mampu-bantu-jawab-persoalan-struktural",
+      "time": "20:53 WIB"
+    },
+    {
+      "title": "Prabowo Minta Pembelajaran Sejarah Diperkuat: Nusantara Peradaban Hebat",
+      "link": "https://news.detik.com/berita/d-8794362/prabowo-minta-pembelajaran-sejarah-diperkuat-nusantara-peradaban-hebat",
+      "time": "20:52 WIB"
+    },
+    {
+      "title": "Viral Tawuran Bersenjata di Flyover Kampung Melayu hingga Tutup Jalan",
+      "link": "https://news.detik.com/berita/d-8794359/viral-tawuran-bersenjata-di-flyover-kampung-melayu-hingga-tutup-jalan",
+      "time": "20:50 WIB"
+    },
+    {
+      "title": "Alfamart Raih Penghargaan Retail Network Leadership &amp;amp; Omnichannel Innovations",
+      "link": "https://news.detik.com/berita/d-8794330/alfamart-raih-penghargaan-retail-network-leadership-omnichannel-innovations",
+      "time": "20:37 WIB"
+    },
+    {
+      "title": "Bamsoet Optimis Usai Amran Jadi Wapres: Pengalamannya Dibutuhkan Negara",
+      "link": "https://news.detik.com/berita/d-8794319/bamsoet-optimis-usai-amran-jadi-wapres-pengalamannya-dibutuhkan-negara",
+      "time": "20:33 WIB"
+    },
+    {
+      "title": "Alfamart Raih Penghargaan atas Bisnis Terintegritas, HAM, dan Lingkungan",
+      "link": "https://news.detik.com/berita/d-8794317/alfamart-raih-penghargaan-atas-bisnis-terintegritas-ham-dan-lingkungan",
+      "time": "20:31 WIB"
+    },
+    {
+      "title": "Bakal Bertolak ke AS, Prabowo Titip Pemerintahan ke Amran",
+      "link": "https://news.detik.com/berita/d-8794315/bakal-bertolak-ke-as-prabowo-titip-pemerintahan-ke-amran",
+      "time": "20:28 WIB"
+    },
+    {
+      "title": "3 Tersangka Sindikat Black Dollar di Jaksel Dijerat, 1 Orang DPO Diburu",
+      "link": "https://news.detik.com/berita/d-8794302/3-tersangka-sindikat-black-dollar-di-jaksel-dijerat-1-orang-dpo-diburu",
+      "time": "20:23 WIB"
+    },
+    {
+      "title": "Sambut Amran, Putri Zulhas Sebut Kedua Cawapres Putra Terbaik Bangsa",
+      "link": "https://news.detik.com/berita/d-8794300/sambut-amran-putri-zulhas-sebut-kedua-cawapres-putra-terbaik-bangsa",
+      "time": "20:22 WIB"
+    },
+    {
+      "title": "Prabowo Bicara Capaian: Tak Mau Sombong, Tapi Boleh Selebrasi",
+      "link": "https://news.detik.com/berita/d-8794298/prabowo-bicara-capaian-tak-mau-sombong-tapi-boleh-selebrasi",
+      "time": "20:21 WIB"
+    },
+    {
+      "title": "Akademisi Dukung Kapolri: Pesan &#x27;Jaga Jempol&#x27; Perlu Jadi Gerakan Literasi",
+      "link": "https://news.detik.com/berita/d-8794296/akademisi-dukung-kapolri-pesan-jaga-jempol-perlu-jadi-gerakan-literasi",
+      "time": "20:16 WIB"
+    },
+    {
+      "title": "Trio Begal di Tangerang Ditangkap Usai Jual Motor Curian di Medsos",
+      "link": "https://news.detik.com/berita/d-8794295/trio-begal-di-tangerang-ditangkap-usai-jual-motor-curian-di-medsos",
+      "time": "20:16 WIB"
+    },
+    {
+      "title": "MPR Tegaskan Sugiono Persilakan Amran Jadi Wapres Bukan Pengunduran Diri",
+      "link": "https://news.detik.com/berita/d-8794293/mpr-tegaskan-sugiono-persilakan-amran-jadi-wapres-bukan-pengunduran-diri",
+      "time": "20:14 WIB"
+    },
+    {
+      "title": "Rasa Bangga Siswi Sekolah Rakyat Bernyanyi di Hadapan Presiden Prabowo",
+      "link": "https://news.detik.com/berita/d-8794292/rasa-bangga-siswi-sekolah-rakyat-bernyanyi-di-hadapan-presiden-prabowo",
+      "time": "20:14 WIB"
+    },
+    {
+      "title": "Prabowo Sebut Angka Keracunan MBG Turun Drastis Usai Listyo Ditangkap",
+      "link": "https://news.detik.com/berita/d-8794283/prabowo-sebut-angka-keracunan-mbg-turun-drastis-usai-listyo-ditangkap",
+      "time": "19:58 WIB"
+    },
+    {
+      "title": "Canda Prabowo Mau Amran Rangkap Wapres dan Mentan",
+      "link": "https://news.detik.com/berita/d-8794268/canda-prabowo-mau-amran-rangkap-wapres-dan-mentan",
+      "time": "19:47 WIB"
+    },
+    {
+      "title": "Karangan Bunga Mulai Padati Kediaman Amran Usai Resmi Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8794294/karangan-bunga-mulai-padati-kediaman-amran-usai-resmi-jadi-wapres",
+      "time": "19:45 WIB"
+    },
+    {
+      "title": "Prabowo Minta Karhutla Diusut Terus: Apa Ini Upaya Destabilisasi Negara?",
+      "link": "https://news.detik.com/berita/d-8794261/prabowo-minta-karhutla-diusut-terus-apa-ini-upaya-destabilisasi-negara",
+      "time": "19:40 WIB"
+    },
+    {
+      "title": "Prabowo: Selama 2 Tahun Kita Hadapi Tantangan Alam dan Dinamika Politik",
+      "link": "https://news.detik.com/berita/d-8794229/prabowo-selama-2-tahun-kita-hadapi-tantangan-alam-dan-dinamika-politik",
+      "time": "19:35 WIB"
+    },
+    {
+      "title": "Terungkap Bagi Peran Sejoli Partner in Crime Maling Motor di Bekasi",
+      "link": "https://news.detik.com/berita/d-8794207/terungkap-bagi-peran-sejoli-partner-in-crime-maling-motor-di-bekasi",
+      "time": "19:12 WIB"
+    },
+    {
+      "title": "Momen Wapres Amran Duduk di Sebelah Prabowo Saat Sidang Kabinet",
+      "link": "https://news.detik.com/berita/d-8794180/momen-wapres-amran-duduk-di-sebelah-prabowo-saat-sidang-kabinet",
+      "time": "18:58 WIB"
+    },
+    {
+      "title": "Perdana, Amran Hadiri Sidang Kabinet sebagai Wapres",
+      "link": "https://news.detik.com/berita/d-8794176/perdana-amran-hadiri-sidang-kabinet-sebagai-wapres",
+      "time": "18:55 WIB"
+    },
+    {
+      "title": "MPR Sampaikan Penghormatan ke Sugiono: Keikhlasan Saudara Jadi Teladan",
+      "link": "https://news.detik.com/berita/d-8794166/mpr-sampaikan-penghormatan-ke-sugiono-keikhlasan-saudara-jadi-teladan",
+      "time": "18:49 WIB"
+    },
+    {
+      "title": "Kronologi Sejoli in Crime Curi Motor Dikejar Korban hingga Dibekuk di Bogor",
+      "link": "https://news.detik.com/berita/d-8794160/kronologi-sejoli-in-crime-curi-motor-dikejar-korban-hingga-dibekuk-di-bogor",
+      "time": "18:43 WIB"
+    },
+    {
+      "title": "Hujan Es juga Guyur Bandung, BMKG Jelaskan Penyebabnya",
+      "link": "https://news.detik.com/berita/d-8794158/hujan-es-juga-guyur-bandung-bmkg-jelaskan-penyebabnya",
+      "time": "18:42 WIB"
+    },
+    {
+      "title": "Banjir di Bener Meriah Aceh, 15 Ribu Keluarga Terdampak",
+      "link": "https://news.detik.com/berita/d-8794142/banjir-di-bener-meriah-aceh-15-ribu-keluarga-terdampak",
+      "time": "18:34 WIB"
+    },
+    {
+      "title": "Pramono Minta BPBD DKI Siaga Hadapi Potensi Banjir Kiriman hingga 16 Desember",
+      "link": "https://news.detik.com/berita/d-8794119/pramono-minta-bpbd-dki-siaga-hadapi-potensi-banjir-kiriman-hingga-16-desember",
+      "time": "18:25 WIB"
+    },
+    {
+      "title": "Pramono Yakin Prabowo-Amran Bisa Bawa Indonesia Lebih Baik",
+      "link": "https://news.detik.com/berita/d-8794104/pramono-yakin-prabowo-amran-bisa-bawa-indonesia-lebih-baik",
+      "time": "18:19 WIB"
+    },
+    {
+      "title": "Dasco Tegaskan Pemilihan Wapres Amran Sulaiman Sesuai Mekanisme",
+      "link": "https://news.detik.com/berita/d-8794093/dasco-tegaskan-pemilihan-wapres-amran-sulaiman-sesuai-mekanisme",
+      "time": "18:10 WIB"
+    },
+    {
+      "title": "Modus Sindikat Black Dollar di Jaksel: USD 100 Palsu Dijual Rp 400 Ribu",
+      "link": "https://news.detik.com/berita/d-8794082/modus-sindikat-black-dollar-di-jaksel-usd-100-palsu-dijual-rp-400-ribu",
+      "time": "18:05 WIB"
+    },
+    {
+      "title": "Polda Jatim Serahkan 4 ABH Kasus Kematian Siswi di Malang ke Kejaksaan",
+      "link": "https://news.detik.com/berita/d-8794064/polda-jatim-serahkan-4-abh-kasus-kematian-siswi-di-malang-ke-kejaksaan",
+      "time": "18:00 WIB"
+    },
+    {
+      "title": "Banjir Terjang Ledeng dan Pasteur Bandung, Pemotor Nyaris Hanyut",
+      "link": "https://news.detik.com/berita/d-8794061/banjir-terjang-ledeng-dan-pasteur-bandung-pemotor-nyaris-hanyut",
+      "time": "17:57 WIB"
+    },
+    {
+      "title": "3 Mobil Tabrakan di GT Cibubur Jagorawi, Lalin Sempat Macet",
+      "link": "https://news.detik.com/berita/d-8794052/3-mobil-tabrakan-di-gt-cibubur-jagorawi-lalin-sempat-macet",
+      "time": "17:56 WIB"
+    },
+    {
+      "title": "Jokowi Ucapkan Selamat ke Wapres Amran Sulaiman",
+      "link": "https://news.detik.com/berita/d-8794048/jokowi-ucapkan-selamat-ke-wapres-amran-sulaiman",
+      "time": "17:53 WIB"
+    },
+    {
+      "title": "Sejoli &#x27;Partner in Crime&#x27; Sudah Puluhan Kali Curi Motor di Bogor dan Bekasi",
+      "link": "https://news.detik.com/berita/d-8794035/sejoli-partner-in-crime-sudah-puluhan-kali-curi-motor-di-bogor-dan-bekasi",
+      "time": "17:50 WIB"
+    },
+    {
+      "title": "Walkot Pekanbaru Potong Kabel FO di Jalan Paus, Arahkan ke Bawah Tanah",
+      "link": "https://news.detik.com/berita/d-8794030/walkot-pekanbaru-potong-kabel-fo-di-jalan-paus-arahkan-ke-bawah-tanah",
+      "time": "17:47 WIB"
+    },
+    {
+      "title": "Andre Rosiade: Sugiono Tunjukkan Jiwa Negarawan",
+      "link": "https://news.detik.com/berita/d-8794029/andre-rosiade-sugiono-tunjukkan-jiwa-negarawan",
+      "time": "17:47 WIB"
+    },
+    {
+      "title": "Rumah Wapres Amran Sulaiman di Jaksel Mulai Dijaga Paspampres",
+      "link": "https://news.detik.com/berita/d-8794021/rumah-wapres-amran-sulaiman-di-jaksel-mulai-dijaga-paspampres",
+      "time": "17:45 WIB"
+    },
+    {
+      "title": "Menteri, Wamen, dan Kepala Lembaga Merapat ke Istana Jelang Sidang Kabinet",
+      "link": "https://news.detik.com/berita/d-8794018/menteri-wamen-dan-kepala-lembaga-merapat-ke-istana-jelang-sidang-kabinet",
+      "time": "17:44 WIB"
+    },
+    {
+      "title": "Hujan Disertai Angin di Bandung Bikin 10 Pohon Tumbang, Kendaraan-Rumah Tertimpa",
+      "link": "https://news.detik.com/berita/d-8794013/hujan-disertai-angin-di-bandung-bikin-10-pohon-tumbang-kendaraan-rumah-tertimpa",
+      "time": "17:42 WIB"
+    },
+    {
+      "title": "Toko Material di Pondok Ranggon Jaktim Terbakar, Api Berkobar",
+      "link": "https://news.detik.com/berita/d-8794012/toko-material-di-pondok-ranggon-jaktim-terbakar-api-berkobar",
+      "time": "17:41 WIB"
+    },
+    {
+      "title": "Sejoli Curi Motor di Bekasi, Dikejar Korban hingga Tertangkap di Bogor",
+      "link": "https://news.detik.com/berita/d-8793992/sejoli-curi-motor-di-bekasi-dikejar-korban-hingga-tertangkap-di-bogor",
+      "time": "17:37 WIB"
+    },
+    {
+      "title": "Timeline Gibran Berhenti hingga Kursi Wapres Kini Diisi Amran Sulaiman",
+      "link": "https://news.detik.com/berita/d-8793990/timeline-gibran-berhenti-hingga-kursi-wapres-kini-diisi-amran-sulaiman",
+      "time": "17:34 WIB"
+    },
+    {
+      "title": "Babi Hutan Masuk Masjid di Pekalongan, Berujung Dibunuh",
+      "link": "https://news.detik.com/berita/d-8793984/babi-hutan-masuk-masjid-di-pekalongan-berujung-dibunuh",
+      "time": "17:31 WIB"
+    },
+    {
+      "title": "Tingkatkan Pelayanan Publik, Wamendagri Minta Pemda Perkuat Kapasitas ASN",
+      "link": "https://news.detik.com/berita/d-8793926/tingkatkan-pelayanan-publik-wamendagri-minta-pemda-perkuat-kapasitas-asn",
+      "time": "17:30 WIB"
+    },
+    {
+      "title": "Polisi Ungkap Black Dollar Palsu Rp 28 Miliar di Jaksel",
+      "link": "https://news.detik.com/berita/d-8793973/polisi-ungkap-black-dollar-palsu-rp-28-miliar-di-jaksel",
+      "time": "17:23 WIB"
+    },
+    {
+      "title": "Sidang Vonis Eks Menag Yaqut Digelar 22 Desember",
+      "link": "https://news.detik.com/berita/d-8793972/sidang-vonis-eks-menag-yaqut-digelar-22-desember",
+      "time": "17:23 WIB"
+    },
+    {
+      "title": "Momen Sugiono Peluk Istri Usai Pelantikan Wapres Amran, Disaksikan Prabowo",
+      "link": "https://news.detik.com/berita/d-8793961/momen-sugiono-peluk-istri-usai-pelantikan-wapres-amran-disaksikan-prabowo",
+      "time": "17:20 WIB"
+    },
+    {
+      "title": "Izin Umrah Pindah ke Kemenhaj, Ini 5 Cara Cek Legalitas Travel Tepercaya",
+      "link": "https://news.detik.com/berita/d-8793960/izin-umrah-pindah-ke-kemenhaj-ini-5-cara-cek-legalitas-travel-tepercaya",
+      "time": "17:20 WIB"
+    },
+    {
+      "title": "Prabowo Apresiasi Pemilihan Wapres Lewat Musyawarah Mufakat: Suasana Adem",
+      "link": "https://news.detik.com/berita/d-8793958/prabowo-apresiasi-pemilihan-wapres-lewat-musyawarah-mufakat-suasana-adem",
+      "time": "17:19 WIB"
+    },
+    {
+      "title": "Pantun Muzani untuk Wapres Amran: Semoga Amanah Membawa Sejahtera",
+      "link": "https://news.detik.com/berita/d-8793957/pantun-muzani-untuk-wapres-amran-semoga-amanah-membawa-sejahtera",
+      "time": "17:16 WIB"
+    },
+    {
+      "title": "Gibran Doakan Amran: Saya Kira Akan Jalankan Tugas Lebih Baik dari Saya",
+      "link": "https://news.detik.com/berita/d-8793954/gibran-doakan-amran-saya-kira-akan-jalankan-tugas-lebih-baik-dari-saya",
+      "time": "17:16 WIB"
+    },
+    {
+      "title": "Sopir Pikap Dipalak Dekat Tol Tomang, 6 Pelaku Ditangkap",
+      "link": "https://news.detik.com/berita/d-8793928/sopir-pikap-dipalak-dekat-tol-tomang-6-pelaku-ditangkap",
+      "time": "17:06 WIB"
+    },
+    {
+      "title": "Penampakan Maung Limousine &#x27;Indonesia 2&#x27; Kendaraan Dinas Wapres Amran di MPR",
+      "link": "https://news.detik.com/berita/d-8793918/penampakan-maung-limousine-indonesia-2-kendaraan-dinas-wapres-amran-di-mpr",
+      "time": "17:01 WIB"
+    },
+    {
+      "title": "Menteri PANRB Dorong Pelayanan Publik Tulus, Cepat, dan Berintegritas",
+      "link": "https://news.detik.com/berita/d-8793902/menteri-panrb-dorong-pelayanan-publik-tulus-cepat-dan-berintegritas",
+      "time": "16:55 WIB"
+    },
+    {
+      "title": "Prabowo Tepuk-tepuk Bahu Gibran Usai Pelantikan Wapres Amran",
+      "link": "https://news.detik.com/berita/d-8793897/prabowo-tepuk-tepuk-bahu-gibran-usai-pelantikan-wapres-amran",
+      "time": "16:50 WIB"
+    },
+    {
+      "title": "Prabowo Panggil Sugiono dan Beri Isyarat Peluk Amran Usai Pelantikan Wapres",
+      "link": "https://news.detik.com/berita/d-8793893/prabowo-panggil-sugiono-dan-beri-isyarat-peluk-amran-usai-pelantikan-wapres",
+      "time": "16:47 WIB"
+    },
+    {
+      "title": "4 ABH Pembunuh Silva Dilimpahkan ke Kejaksaan",
+      "link": "https://news.detik.com/berita/d-8793891/4-abh-pembunuh-silva-dilimpahkan-ke-kejaksaan",
+      "time": "16:46 WIB"
+    },
+    {
+      "title": "Tito Dorong Penguatan Mal Pelayanan Publik dan Layanan Digital Pemerintah",
+      "link": "https://news.detik.com/berita/d-8793886/tito-dorong-penguatan-mal-pelayanan-publik-dan-layanan-digital-pemerintah",
+      "time": "16:41 WIB"
+    },
+    {
+      "title": "Tetangga Sambut Gembira Amran Sulaiman Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8793884/tetangga-sambut-gembira-amran-sulaiman-jadi-wapres",
+      "time": "16:39 WIB"
+    },
+    {
+      "title": "Ini Isi TAP MPR Tetapkan Andi Amran Sulaiman Wapres Sisa Masa Jabatan 2024-2029",
+      "link": "https://news.detik.com/berita/d-8793871/ini-isi-tap-mpr-tetapkan-andi-amran-sulaiman-wapres-sisa-masa-jabatan-2024-2029",
+      "time": "16:32 WIB"
+    },
+    {
+      "title": "Ketua MPR: Dalam Rapat Gabungan Amran Telah Diminta Serius Perhatikan Papua",
+      "link": "https://news.detik.com/berita/d-8793867/ketua-mpr-dalam-rapat-gabungan-amran-telah-diminta-serius-perhatikan-papua",
+      "time": "16:30 WIB"
+    },
+    {
+      "title": "Ini Isi Sumpah Amran Sulaiman Saat Dilantik Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8793863/ini-isi-sumpah-amran-sulaiman-saat-dilantik-jadi-wapres",
+      "time": "16:29 WIB"
+    },
+    {
+      "title": "Sah! Andi Amran Sulaiman Wapres Sisa Masa Jabatan 2024-2029!",
+      "link": "https://news.detik.com/berita/d-8793837/sah-andi-amran-sulaiman-wapres-sisa-masa-jabatan-2024-2029",
+      "time": "16:19 WIB"
+    },
+    {
+      "title": "PDIP Interupsi Sidang Pemilihan Wapres, Minta Amran Prioritaskan Papua",
+      "link": "https://news.detik.com/berita/d-8793836/pdip-interupsi-sidang-pemilihan-wapres-minta-amran-prioritaskan-papua",
+      "time": "16:19 WIB"
+    },
+    {
+      "title": "Siswa SD di Subang Diduga Dibakar Teman gegara Tolak Tantangan Api",
+      "link": "https://news.detik.com/berita/d-8793821/siswa-sd-di-subang-diduga-dibakar-teman-gegara-tolak-tantangan-api",
+      "time": "16:10 WIB"
+    },
+    {
+      "title": "KemenPAN-RB Raih Penghargaan Mitra Kolaborasi Terbaik dari BSSN",
+      "link": "https://news.detik.com/berita/d-8793817/kemenpan-rb-raih-penghargaan-mitra-kolaborasi-terbaik-dari-bssn",
+      "time": "16:10 WIB"
+    },
+    {
+      "title": "Amran Sulaiman Ganti Dasi Jadi Warna Biru Muda Saat Pelantikan Wapres",
+      "link": "https://news.detik.com/berita/d-8793814/amran-sulaiman-ganti-dasi-jadi-warna-biru-muda-saat-pelantikan-wapres",
+      "time": "16:10 WIB"
+    },
+    {
+      "title": "Amran Sulaiman Terpilih Jadi Wapres, Bahlil: Figur yang Mumpuni",
+      "link": "https://news.detik.com/berita/d-8793800/amran-sulaiman-terpilih-jadi-wapres-bahlil-figur-yang-mumpuni",
+      "time": "16:07 WIB"
+    },
+    {
+      "title": "Menteri-menteri Kabinet Merah Putih Hadiri Pelantikan Amran Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8793782/menteri-menteri-kabinet-merah-putih-hadiri-pelantikan-amran-jadi-wapres",
+      "time": "16:03 WIB"
+    },
+    {
+      "title": "Gibran Hadiri Pelantikan Wapres Amran Sulaiman di MPR",
+      "link": "https://news.detik.com/berita/d-8793779/gibran-hadiri-pelantikan-wapres-amran-sulaiman-di-mpr",
+      "time": "16:02 WIB"
+    },
+    {
+      "title": "Gerindra: Terpilihnya Amran Secara Musyawarah Mufakat Bukti Kedewasaan Politik",
+      "link": "https://news.detik.com/berita/d-8793776/gerindra-terpilihnya-amran-secara-musyawarah-mufakat-bukti-kedewasaan-politik",
+      "time": "16:01 WIB"
+    },
+    {
+      "title": "Pemuda Dibacok Saat Tawuran di Jakbar, 4 Pelaku Ditangkap",
+      "link": "https://news.detik.com/berita/d-8793765/pemuda-dibacok-saat-tawuran-di-jakbar-4-pelaku-ditangkap",
+      "time": "15:58 WIB"
+    },
+    {
+      "title": "JK Tiba di Gedung MPR Hadiri Pelantikan Wapres Baru, Disambut Amran",
+      "link": "https://news.detik.com/berita/d-8793752/jk-tiba-di-gedung-mpr-hadiri-pelantikan-wapres-baru-disambut-amran",
+      "time": "15:56 WIB"
+    },
+    {
+      "title": "Momen Amran Diajak Selfie di MPR Usai Terpilih Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8793750/momen-amran-diajak-selfie-di-mpr-usai-terpilih-jadi-wapres",
+      "time": "15:55 WIB"
+    },
+    {
+      "title": "Rekam Jejak Mentereng Amran Sulaiman yang Terpilih Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8793732/rekam-jejak-mentereng-amran-sulaiman-yang-terpilih-jadi-wapres",
+      "time": "15:45 WIB"
+    },
+    {
+      "title": "Polres Jaktim Musnahkan 12,6 Juta Tramadol, Tegaskan Perangi Narkoba",
+      "link": "https://news.detik.com/berita/d-8793731/polres-jaktim-musnahkan-12-6-juta-tramadol-tegaskan-perangi-narkoba",
+      "time": "15:45 WIB"
+    },
+    {
+      "title": "Alasan Sugiono Persilakan Amran Sulaiman Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8793663/alasan-sugiono-persilakan-amran-sulaiman-jadi-wapres",
+      "time": "15:30 WIB"
+    },
+    {
+      "title": "Tak Ada Pembatas, Pemotor Tercebur ke Kalimalang Saat Putar Balik",
+      "link": "https://news.detik.com/berita/d-8793662/tak-ada-pembatas-pemotor-tercebur-ke-kalimalang-saat-putar-balik",
+      "time": "15:29 WIB"
+    },
+    {
+      "title": "Prabowo Tiba di Gedung MPR, Hadiri Pelantikan Amran Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8793657/prabowo-tiba-di-gedung-mpr-hadiri-pelantikan-amran-jadi-wapres",
+      "time": "15:27 WIB"
+    },
+    {
+      "title": "Pernyataan Lengkap Ketua MPR RI Umumkan Amran Sulaiman Terpilih Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8793650/pernyataan-lengkap-ketua-mpr-ri-umumkan-amran-sulaiman-terpilih-jadi-wapres",
+      "time": "15:23 WIB"
+    },
+    {
+      "title": "Momen Amran Diminta Selfie Anggota MPR Usai Sesi Musyawarah Mufakat",
+      "link": "https://news.detik.com/berita/d-8793644/momen-amran-diminta-selfie-anggota-mpr-usai-sesi-musyawarah-mufakat",
+      "time": "15:22 WIB"
+    },
+    {
+      "title": "MPR Bakal Langsung Lantik Amran Sulaiman Jadi Wapres Sore Ini",
+      "link": "https://news.detik.com/berita/d-8793636/mpr-bakal-langsung-lantik-amran-sulaiman-jadi-wapres-sore-ini",
+      "time": "15:17 WIB"
+    },
+    {
+      "title": "Kedapatan Bawa Sabu, Pria di Jakbar Diciduk Polisi",
+      "link": "https://news.detik.com/berita/d-8793632/kedapatan-bawa-sabu-pria-di-jakbar-diciduk-polisi",
+      "time": "15:14 WIB"
+    },
+    {
+      "title": "Amran Sulaiman Terpilih Jadi Wapres, Sugiono Langsung Peluk",
+      "link": "https://news.detik.com/berita/d-8793626/amran-sulaiman-terpilih-jadi-wapres-sugiono-langsung-peluk",
+      "time": "15:13 WIB"
+    },
+    {
+      "title": "Sah! MPR Tetapkan Amran Sulaiman Jadi Wapres",
+      "link": "https://news.detik.com/berita/d-8793621/sah-mpr-tetapkan-amran-sulaiman-jadi-wapres",
+      "time": "15:09 WIB"
+    }
+  ]
 }
